@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.4.1](https://github.com/TobiasMende/hcloud-fip-announcer/compare/v0.4.0...v0.4.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update k8s.io/utils digest to 229abab ([#54](https://github.com/TobiasMende/hcloud-fip-announcer/issues/54)) ([a3963d9](https://github.com/TobiasMende/hcloud-fip-announcer/commit/a3963d987e5c85918764aac9ef1eb129d6beb26b))
+* **deps:** update kubernetes modules ([#60](https://github.com/TobiasMende/hcloud-fip-announcer/issues/60)) ([cd7434d](https://github.com/TobiasMende/hcloud-fip-announcer/commit/cd7434d429747317352d3de8ab09fdf709184b1c))
+* **deps:** update kubernetes modules to v0.37.2 ([#37](https://github.com/TobiasMende/hcloud-fip-announcer/issues/37)) ([4c14992](https://github.com/TobiasMende/hcloud-fip-announcer/commit/4c149927406b59299b905980aa90943caafd5e8c))
+* **deps:** update kubernetes modules to v0.37.3 ([#51](https://github.com/TobiasMende/hcloud-fip-announcer/issues/51)) ([7a6b8ab](https://github.com/TobiasMende/hcloud-fip-announcer/commit/7a6b8ab8d84a9b7efeb4fa740ff5204a99172615))
+* **deps:** update module github.com/hetznercloud/hcloud-go/v2 to v2.54.0 ([#53](https://github.com/TobiasMende/hcloud-fip-announcer/issues/53)) ([ab1de8d](https://github.com/TobiasMende/hcloud-fip-announcer/commit/ab1de8d17926c75d8bef4ad2243c3dabb0c8b10b))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.34.0 ([#39](https://github.com/TobiasMende/hcloud-fip-announcer/issues/39)) ([4817d1b](https://github.com/TobiasMende/hcloud-fip-announcer/commit/4817d1b7f0b7196a210797d23e23667e55fb2e2d))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([#52](https://github.com/TobiasMende/hcloud-fip-announcer/issues/52)) ([01e9243](https://github.com/TobiasMende/hcloud-fip-announcer/commit/01e924329ae39edb137bdc33ec0419fb8aca3a66))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.37.0 ([#58](https://github.com/TobiasMende/hcloud-fip-announcer/issues/58)) ([c8fbcd7](https://github.com/TobiasMende/hcloud-fip-announcer/commit/c8fbcd7057de440cdab144a2dea9a2edfd32c532))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.39.1 ([#64](https://github.com/TobiasMende/hcloud-fip-announcer/issues/64)) ([8179161](https://github.com/TobiasMende/hcloud-fip-announcer/commit/8179161a70c24a476fd45286da59af32d31d9999))
+* **deps:** update module github.com/onsi/gomega to v1.45.0 ([#59](https://github.com/TobiasMende/hcloud-fip-announcer/issues/59)) ([ef0f753](https://github.com/TobiasMende/hcloud-fip-announcer/commit/ef0f75361afb28efed2224d8bb2c287fea23cf4b))
+* **deps:** update module github.com/onsi/gomega to v1.45.1 ([#63](https://github.com/TobiasMende/hcloud-fip-announcer/issues/63)) ([7112673](https://github.com/TobiasMende/hcloud-fip-announcer/commit/71126735b6c374074f5d54fb3cae36f076afa09e))
+* **deps:** update module github.com/onsi/gomega to v1.47.1 ([#66](https://github.com/TobiasMende/hcloud-fip-announcer/issues/66)) ([4f2fac8](https://github.com/TobiasMende/hcloud-fip-announcer/commit/4f2fac8de55d49a4e1e4349854e878bfb3d71d3d))
+* **deps:** update module github.com/onsi/gomega to v1.47.2 ([#68](https://github.com/TobiasMende/hcloud-fip-announcer/issues/68)) ([8a27af6](https://github.com/TobiasMende/hcloud-fip-announcer/commit/8a27af651348c75cb43f7f61b0e3fb24eee33e01))
+* **deps:** update module github.com/onsi/gomega to v1.47.3 ([#70](https://github.com/TobiasMende/hcloud-fip-announcer/issues/70)) ([c83d61c](https://github.com/TobiasMende/hcloud-fip-announcer/commit/c83d61c900f797df7e85cdbbbe3c4f05c2fdb47f))
+* **deps:** update module github.com/onsi/gomega to v1.47.4 ([#71](https://github.com/TobiasMende/hcloud-fip-announcer/issues/71)) ([139c414](https://github.com/TobiasMende/hcloud-fip-announcer/commit/139c4141e1847c86511f5f03e044e0f71ee7c49f))
+* **deps:** update module github.com/onsi/gomega to v1.47.5 ([#72](https://github.com/TobiasMende/hcloud-fip-announcer/issues/72)) ([5fdc139](https://github.com/TobiasMende/hcloud-fip-announcer/commit/5fdc1391adfe0e1f0ab4e7c5117f7cb8e1e81d94))
+* **deps:** update module sigs.k8s.io/controller-runtime to v0.25.3 ([#47](https://github.com/TobiasMende/hcloud-fip-announcer/issues/47)) ([00d6d90](https://github.com/TobiasMende/hcloud-fip-announcer/commit/00d6d905e67d4d827146e865bb865668a35fe1f9))
+
 ## [0.4.0](https://github.com/TobiasMende/hcloud-fip-announcer/compare/v0.3.0...v0.4.0) (2026-10-24)
 
 
